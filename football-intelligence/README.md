@@ -68,6 +68,18 @@ streamlit run app.py
 
 The app fetches a pinned CSV snapshot at runtime. Raw data is not committed to this repository. Generated CSV outputs are written to `outputs/` locally and should not be committed without checking the source terms.
 
+## Deploy the interactive dashboard
+
+The app is structured for Streamlit Community Cloud. To publish it, sign in to Streamlit Community Cloud with the GitHub account that has admin access to this repository, create an app, and use:
+
+- Repository: `abdu08099-arch/north-analytics-portfolio`
+- Branch: `main`
+- Main file path: `football-intelligence/app.py`
+- Requirements file: `football-intelligence/requirements.txt`
+- Suggested app subdomain: `north-analytics-player-intelligence` (if available)
+
+Community Cloud deploys the app under a `streamlit.app` URL. The exact URL is assigned when deployment is completed. After deployment, add that URL to the project case page on the North Analytics website.
+
 ## Limitations
 
 - The source repository states that its compilation is for informational, non-commercial use, requires attribution for public projects and carries no warranty. Provider terms also apply. Read the [upstream disclaimer](https://github.com/oladeeayo/open-matchday/blob/master/DISCLAIMER.md) before reuse.
