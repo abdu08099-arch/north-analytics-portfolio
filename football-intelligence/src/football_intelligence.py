@@ -163,7 +163,7 @@ def eligible_players(
         players["minutes"].ge(min_minutes)
         & players["role"].isin(["Forward", "Midfielder", "Defender"])
     ].copy()
-    if roles:
+    if roles is not None:
         selected = selected.loc[selected["role"].isin(list(roles))]
     return selected.sort_values(
         ["goal_contributions_per90", "minutes"], ascending=[False, False]
