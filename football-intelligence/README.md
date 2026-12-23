@@ -68,17 +68,17 @@ streamlit run app.py
 
 The app fetches a pinned CSV snapshot at runtime. Raw data is not committed to this repository. Generated CSV outputs are written to `outputs/` locally and should not be committed without checking the source terms.
 
-## Deploy the interactive dashboard
+## Live interactive dashboard
 
-The app is structured for Streamlit Community Cloud. To publish it, sign in to Streamlit Community Cloud with the GitHub account that has admin access to this repository, create an app, and use:
+The Streamlit Community Cloud app is deployed and publicly accessible:
 
-- Repository: `abdu08099-arch/north-analytics-portfolio`
-- Branch: `main`
-- Main file path: `football-intelligence/app.py`
-- Requirements file: `football-intelligence/requirements.txt`
-- Suggested app subdomain: `north-analytics-player-intelligence` (if available)
+- **Live dashboard:** https://north-analytics-portfolio-yitajb9rbtdzykakrim3lx.streamlit.app/
+- **Repository:** `abdu08099-arch/north-analytics-portfolio`
+- **Branch:** `main`
+- **Main file path:** `football-intelligence/app.py`
+- **Requirements file:** `football-intelligence/requirements.txt`
 
-Community Cloud deploys the app under a `streamlit.app` URL. The exact URL is assigned when deployment is completed. After deployment, add that URL to the project case page on the North Analytics website.
+The project page and North Analytics homepage link directly to the live dashboard. The source code remains in this repository; Streamlit hosts the interactive Python app.
 
 ## Limitations
 
