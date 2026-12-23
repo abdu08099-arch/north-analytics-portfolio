@@ -1,0 +1,33 @@
+name: Football Intelligence CI
+
+on:
+  pull_request:
+    paths:
+      - "football-intelligence/**"
+      - ".github/workflows/football-analysis.yml"
+  push:
+    branches:
+      - feature/superliga-2026-27-analysis
+    paths:
+      - "football-intelligence/**"
+      - ".github/workflows/football-analysis.yml"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: football-intelligence
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: football-intelligence/requirements.txt
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run unit tests
+        run: pytest -q
+      - name: Run data pipeline against pinned source
+        run: python src/football_intelligence.py
