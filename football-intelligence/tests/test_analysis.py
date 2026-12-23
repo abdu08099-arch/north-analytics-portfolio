@@ -1,4 +1,10 @@
+import sys
+from pathlib import Path
+
 import pandas as pd
+
+# Make the project root importable when pytest runs from the project directory.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from src.football_intelligence import (
     aggregate_players,
